@@ -1,0 +1,21 @@
+#!groovy
+// Some Comments
+properties([disableConcurrentBuilds()])
+// net Odnavremmenoy zagruzki
+
+pipline {
+    agent {
+              label 'master'
+              }
+        options {
+                buildDiscarder(logRotator(numToKeepStr: '10', artifactNumToKeepStr: '10'))
+                timestamps()
+        }
+    stages {
+               stage("Preparatons") {
+                     steps {
+                             
+                     }
+               }
+    }
+}
